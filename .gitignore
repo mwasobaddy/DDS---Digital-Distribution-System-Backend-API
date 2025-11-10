@@ -1,15 +1,12 @@
 *.log
 .DS_Store
-.env
 .env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 /.fleet
 /.idea
 /.nova
 /.phpunit.cache
-/.vscode
 /.zed
 /auth.json
 /node_modules
@@ -32,3 +29,4 @@ index-da.html
 da-specific.js
 index-dcd.html
 dcd-form.js
+config.bat
